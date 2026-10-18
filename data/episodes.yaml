@@ -1,6 +1,17 @@
 # Newest episodes first (same order as the site).
 # After editing, run: npm run build  (writes data/episodes.json)
 
+- ep: "33"
+  date: "October 18, 2026"
+  title: "Another Vinyl Grab Bag"
+  description: "Live from the Freeform Portland studios, bringing you sketchy and convoluted through lines on wax."
+  tags:
+    - Sould
+    - R&B 
+    - New Jack Swing
+
+  url: "https://www.mixcloud.com/MissedConnectionsPDX/missed-connections-episode-33/"
+
 - ep: "32"
   date: "September 27, 2026"
   title: "The Soulwax Episode"
