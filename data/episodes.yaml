@@ -1,6 +1,17 @@
 # Newest episodes first (same order as the site).
 # After editing, run: npm run build  (writes data/episodes.json)
 
+- ep: "34"
+  date: "October 31, 2026"
+  title: "Halloween"
+  description: "Keeping it spooky for Hallows Eve"
+  tags:
+    - Halloween 
+    - Goth Wave
+    - New Wave
+
+  url: "https://www.mixcloud.com/MissedConnectionsPDX/missed-connections-episode-34-the-halloween-ep/"
+
 - ep: "33"
   date: "October 18, 2026"
   title: "Another Vinyl Grab Bag"
