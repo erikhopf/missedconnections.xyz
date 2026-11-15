@@ -1,6 +1,18 @@
 # Newest episodes first (same order as the site).
 # After editing, run: npm run build  (writes data/episodes.json)
 
+- ep: "35"
+  date: "November 15, 2026"
+  title: "CDMX and Beyond"
+  description: "This ep we're playing some tracks we heard in Mexico City, some new vinyl we picked up, and a lot of other nonsensical stuff that you'll probably enjoy."
+  tags:
+    - Cumbia
+    - Latin Boogie
+    - Hip Hop
+    - Alternative
+
+  url: "https://www.mixcloud.com/MissedConnectionsPDX/missed-connections-episode-35/"
+
 - ep: "34"
   date: "October 31, 2026"
   title: "Halloween"
