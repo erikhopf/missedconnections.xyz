@@ -1,6 +1,18 @@
 # Newest episodes first (same order as the site).
 # After editing, run: npm run build  (writes data/episodes.json)
 
+- ep: "Special"
+  date: "November 26, 2026"
+  title: "Thanksgiving Special"
+  description: "Got some jazz and soul queued up for a mellow Thanksgiving."
+  tags:
+    - Jazz
+    - Downtempo
+    - Soul
+
+  url: "https://www.mixcloud.com/MissedConnectionsPDX/thanksgiving-with-cg-e/"
+
+
 - ep: "35"
   date: "November 15, 2026"
   title: "CDMX and Beyond"
