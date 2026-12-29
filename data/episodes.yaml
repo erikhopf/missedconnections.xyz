@@ -1,6 +1,15 @@
 # Newest episodes first (same order as the site).
 # After editing, run: npm run build  (writes data/episodes.json)
 
+- ep: "38"
+  date: "December 26, 2026"
+  title: "feat. Crazy Horse, Twizzle, and A$AP Pocky"
+  description: "Three special guests. A bunch of covers. And a dash of insanity. Another wonderful Christmas episode in the books. "
+  tags:
+    - Christmas
+
+  url: "https://www.mixcloud.com/MissedConnectionsPDX/missed-connections-episode-39-feat-crazy-horse-twizzle-and-aap-pocky/"
+
 - ep: "37"
   date: "December 12, 2026"
   title: "feat. DJ Purify"
